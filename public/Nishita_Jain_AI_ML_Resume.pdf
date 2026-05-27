@@ -1,0 +1,153 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2641 >>
+stream
+BT
+/F1 10 Tf
+50 800 Td
+14 TL
+/F1 12 Tf
+(NISHITA JAIN) Tj
+T*
+/F1 10 Tf
+(London, UK | +44 7407 865093 | +91 9462500453 | nishita0502@gmail.com) Tj
+T*
+/F1 10 Tf
+(linkedin.com/in/nishita-jain-0502 | github.com/NiShITa-code | portfolio: NiShITa-code.github.io) Tj
+T*
+T*
+/F1 12 Tf
+(TARGET: AI/ML Engineer - AI Safety, LLM Evaluation, Applied ML) Tj
+T*
+/F1 10 Tf
+(AI safety researcher and software engineer with work in LLM red-teaming, adversarial evaluation,) Tj
+T*
+/F1 10 Tf
+(and backend systems.) Tj
+T*
+T*
+/F1 12 Tf
+(TECHNICAL SKILLS) Tj
+T*
+/F1 10 Tf
+(Languages: Python, C++, SQL, JavaScript, TypeScript) Tj
+T*
+/F1 10 Tf
+(ML/AI: PyTorch, TensorFlow, scikit-learn, HuggingFace Transformers, NLP, deep learning,) Tj
+T*
+/F1 10 Tf
+(reinforcement learning) Tj
+T*
+/F1 10 Tf
+(AI Safety: adversarial prompt generation, LLM red-teaming, vulnerability discovery, evaluation) Tj
+T*
+/F1 10 Tf
+(design, HarmBench-style testing) Tj
+T*
+/F1 10 Tf
+(Engineering: FastAPI, Docker, AWS, LiteLLM, Git/GitHub, CI/CD) Tj
+T*
+T*
+/F1 12 Tf
+(AI SAFETY RESEARCH - IMPERIAL COLLEGE LONDON) Tj
+T*
+/F1 10 Tf
+(Applied bandit algorithms including Thompson Sampling, UCB, MOSS, and epsilon-greedy to) Tj
+T*
+/F1 10 Tf
+(adversarial prompt generation.) Tj
+T*
+/F1 10 Tf
+(Designed evaluation benchmarks across harmful-instruction and adversarial QA settings.) Tj
+T*
+/F1 10 Tf
+(Documented LLM failure modes and sociotechnical risk patterns to inform safer model deployment.) Tj
+T*
+T*
+/F1 12 Tf
+(PUBLICATION) Tj
+T*
+/F1 10 Tf
+(Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts) Tj
+T*
+/F1 10 Tf
+(Co-authored research on automated adversarial vulnerability discovery using RL-guided LoRA) Tj
+T*
+/F1 10 Tf
+(expert selection.) Tj
+T*
+T*
+/F1 12 Tf
+(PROJECTS) Tj
+T*
+/F1 10 Tf
+(Aegis - Multi-Agent AI Code Security Platform) Tj
+T*
+/F1 10 Tf
+(Python, LiteLLM, FastAPI, Docker, Pydantic, GitHub Webhooks; red/blue team pipeline for) Tj
+T*
+/F1 10 Tf
+(vulnerability detection and repair.) Tj
+T*
+T*
+/F1 10 Tf
+(AetherAlpha - Real-Time Financial Analytics Platform) Tj
+T*
+/F1 10 Tf
+(Combined live market streams with AI sentiment scoring and WebSocket delivery for trading) Tj
+T*
+/F1 10 Tf
+(decision support.) Tj
+T*
+T*
+/F1 10 Tf
+(Brain Graph Super-Resolution with GNNs) Tj
+T*
+/F1 10 Tf
+(PyTorch, NetworkX, scikit-learn; team project placing 6th in Kaggle-style competition using) Tj
+T*
+/F1 10 Tf
+(GraphSAGE and attention.) Tj
+T*
+T*
+/F1 12 Tf
+(EDUCATION) Tj
+T*
+/F1 10 Tf
+(MSc Advanced Computing, Imperial College London - Distinction, 2024-2025) Tj
+T*
+/F1 10 Tf
+(BTech Computer Science, Birla Institute of Technology Mesra - First-Class Honours, CGPA 8.79/10) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Title (Nishita Jain - AI ML Resume) /Author (Nishita Jain) >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+0000003004 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /Info 6 0 R >>
+startxref
+3085
+%%EOF
